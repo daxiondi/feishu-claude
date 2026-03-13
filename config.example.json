@@ -1,0 +1,20 @@
+{
+  "feishu": {
+    "appId": "cli_xxx",
+    "appSecret": "xxx",
+    "encryptKey": "",
+    "verificationToken": "",
+    "mode": "websocket",
+    "port": 3001
+  },
+  "claude": {
+    "defaultCwd": "/Users/luo/Documents/seeddance",
+    "maxTurns": 50,
+    "maxBudgetUsd": 5.0,
+    "allowedProjects": {
+      "harpoon": "/Users/luo/Documents/seeddance/Harpoon-client/web",
+      "server": "/Users/luo/Documents/seeddance/Harpoon-server"
+    }
+  },
+  "allowedUsers": []
+}
