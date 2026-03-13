@@ -1,5 +1,7 @@
 # Feishu Claude Code Bridge
 
+[中文文档](./README.zh.md)
+
 A bridge service that connects **Feishu (Lark)** to **Claude Code**, letting you control your local development environment from your phone via Feishu messages.
 
 ## Features
